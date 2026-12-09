@@ -20,9 +20,9 @@ Ubuntu、Debian、AlmaLinux、Rocky Linux、CentOS、Fedora、openSUSE、Raspber
 
 **その他のプロジェクト:**
 
+- **書籍:** [Build Your Own VPN Server](docs/vpn-book.md) · [The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide?store=amazon)
 - **Docker VPN:** [WireGuard](https://github.com/hwdsl2/docker-wireguard), [OpenVPN](https://github.com/hwdsl2/docker-openvpn), [IPsec VPN](https://github.com/hwdsl2/docker-ipsec-vpn-server), [Headscale](https://github.com/hwdsl2/docker-headscale)
 - **AI:** ローカル LLM、チャット、RAG、音声、AI ツール向けの [Self-Hosted AI Stack](https://github.com/hwdsl2/self-hosted-ai-stack)
-- **書籍:** [Build Your Own VPN Server](https://books2read.com/vpnguide) · [The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide)
 
 ## インストール
 
