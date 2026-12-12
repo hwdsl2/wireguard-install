@@ -20,7 +20,7 @@ This script will let you set up your own VPN server in just a few minutes, even 
 
 **Also available:**
 
-- **Books:** [Build Your Own VPN Server](docs/vpn-book.md) · [The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide?store=amazon)
+- **Books:** [Build Your Own VPN Server](docs/vpn-book.md) · [The Self-Hosted AI Builder’s Guide ($0.99)](https://books2read.com/aiguide?store=amazon)
 - **Docker VPN:** [WireGuard](https://github.com/hwdsl2/docker-wireguard), [OpenVPN](https://github.com/hwdsl2/docker-openvpn), [IPsec VPN](https://github.com/hwdsl2/docker-ipsec-vpn-server), [Headscale](https://github.com/hwdsl2/docker-headscale)
 - **AI:** [Self-Hosted AI Stack](https://github.com/hwdsl2/self-hosted-ai-stack) for local LLMs, chat, RAG, voice and AI tools
 
